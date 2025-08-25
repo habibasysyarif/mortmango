@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+html,
+body,
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Afacad Flux", serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 43rem;
+}
+
+main h1 {
+  font-size: 60px;
+  font-weight: 800;
+  -webkit-text-stroke: 3px black;
+}
+
+h2 {
+  letter-spacing: 1px;
+  font-size: 55px !important;
+  font-weight: 900 !important;
+}
+
+button {
+  width: 150px;
+}
+
+.secondary-h2 {
+  position: relative;
+  top: -30px;
+}
+
+/* Anggota */
+
+#anggota main {
+  margin-top: 6rem;
+}
+
+.member {
+  padding-top: 400px;
+  width: 350px;
+  height: 550px;
+  border-radius: 7px;
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Profil */
+
+#profil main {
+  margin-top: 6rem;
+}
+
+/* Produk */
+
+#produk main {
+  margin-top: 6rem;
+}
+
+#produk img:hover {
+  cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+  background-color: #dadada;
+}
+
+/* Media Queries */
+
+@media (min-width: 800px) {
+  .header-logo-mobile {
+    display: none;
+  }
+}
+
+@media (max-width: 414px) {
+  .header-logo-desktop {
+    display: none;
+  }
+  .header-logo-mobile img {
+    width: 10rem;
+    position: relative;
+    top: 5rem;
+  }
+}
